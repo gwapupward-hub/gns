@@ -1,0 +1,20 @@
+[package]
+name = "gwap-names"
+version = "0.1.0"
+description = "GWAP Name Service — on-chain identity layer"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "gwap_names"
+
+[features]
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+cpi = ["no-entrypoint"]
+default = []
+
+[dependencies]
+anchor-lang = "0.29.0"
+anchor-spl = "0.29.0"

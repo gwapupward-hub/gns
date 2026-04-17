@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.next/
+.turbo/
+target/
+*.env
+!*.env.example
+.anchor/
+test-ledger/
+*.so
+*.keypair.json
+public/uploads/
+.DS_Store
